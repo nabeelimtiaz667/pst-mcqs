@@ -1,0 +1,2129 @@
+{
+  "questions": [
+    {
+      "question": "From which two Greek words is the term 'Ideology' derived?",
+      "answers": [
+        "Ideo (ideas) and Logos (science)",
+        "Ideo (thoughts) and Logos (wisdom)",
+        "Idea (theory) and Logos (knowledge)",
+        "Idios (personal) and Logos (reason)"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 2,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "What is ideology in the context of a state's governance?",
+      "answers": [
+        "A set of core beliefs, values, and principles that guide the state's political system, laws, institutions, and governance",
+        "A temporary set of government policies that change with each election",
+        "A collection of foreign diplomatic agreements and treaties",
+        "A system of taxation and economic policies only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 3,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is NOT listed as an importance of ideology?",
+      "answers": [
+        "Military strength development",
+        "Ideology strengthens the unity of the nation",
+        "Ideology helps at the time of crisis",
+        "Establishes national identity"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 3,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "What is the foundation of Pakistan's ideology according to the lectures?",
+      "answers": [
+        "Islam and the belief in the Oneness of God (Tawhid)",
+        "Democracy and secularism",
+        "Socialism and equal distribution of wealth",
+        "Capitalism and free market economy"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 4,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "The Two-Nation Theory suggests that Muslims and Hindus were:",
+      "answers": [
+        "Two separate nations with distinct religions, cultures, and social systems",
+        "Members of the same nation with different religions",
+        "Inhabitants of the same geographical region but different countries",
+        "Two allied nations ready to form a unified state"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 4,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "According to Pakistan's ideological foundation, where does sovereignty belong?",
+      "answers": [
+        "To Allah (Supreme Authority)",
+        "To the people through democratic voting",
+        "To the Parliament and legislative body",
+        "To the military and defense forces"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 4,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "Pakistan's democracy is based on which Islamic principle?",
+      "answers": [
+        "Justice, equality, and consultation (Shura)",
+        "Monarchy and hereditary rule",
+        "Dictatorship and absolute power",
+        "Oligarchy and elite governance"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 4,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is a component of Pakistan's ideology?",
+      "answers": [
+        "Protection of Islamic Culture and Civilization",
+        "Secularization of all government institutions",
+        "Elimination of religious practices from education",
+        "Adoption of Western legal systems entirely"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 5,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "What does Pakistan's ideology promote in terms of economic and social systems?",
+      "answers": [
+        "An economic and social system that eliminates exploitation",
+        "A system that favors the wealthy elite",
+        "Complete free market without government intervention",
+        "Feudal agricultural systems only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 5,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "The Objective Resolution was declared in which year?",
+      "answers": ["1949", "1947", "1956", "1973"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 6,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "Which constitution of Pakistan emphasizes Islamic values most strongly?",
+      "answers": [
+        "The 1973 Constitution",
+        "The 1956 Constitution",
+        "The 1962 Constitution",
+        "The 1985 Constitution"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 6,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "What has been made a compulsory subject in Pakistani schools and universities?",
+      "answers": [
+        "Islamic studies",
+        "Philosophy and ethics only",
+        "Western history and culture",
+        "Foreign language studies exclusively"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 6,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "Which Islamic financial principle has been introduced in Pakistan's banking system?",
+      "answers": [
+        "Interest-free banking",
+        "Fixed interest rates",
+        "Maximum profit banking",
+        "Stock market speculation"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 6,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "What do Zakat and Ushr represent in Pakistan's economic policy?",
+      "answers": [
+        "Forms of Islamic welfare systems",
+        "Types of business taxes",
+        "Export duty charges",
+        "Import tariff mechanisms"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 6,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "Pakistan's foreign policy includes strong support for which global causes?",
+      "answers": [
+        "Muslim causes globally, such as Palestine and Kashmir",
+        "Western colonial interests",
+        "Non-aligned military movements",
+        "International corporate partnerships only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 7,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "What is the primary role of the Council of Islamic Ideology (CII)?",
+      "answers": [
+        "To advise the legislature on whether laws conform to Islamic teachings",
+        "To enforce military law in all provinces",
+        "To manage foreign trade agreements",
+        "To regulate educational curricula exclusively"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 7,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "Which court reviews laws to ensure they are not repugnant to Islam?",
+      "answers": [
+        "Federal Shariat Court",
+        "Supreme Court only",
+        "High Court of provinces",
+        "District courts"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 7,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "What is a requirement for the President and Prime Minister of Pakistan?",
+      "answers": [
+        "They must be Muslims",
+        "They must be civilians only",
+        "They must be military personnel",
+        "They must be from a specific ethnic group"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 7,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "When were the Hudood Ordinances introduced in Pakistan?",
+      "answers": ["1979", "1971", "1985", "1990"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 8,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "What does the Qisas and Diyat Ordinance (1990) introduce?",
+      "answers": [
+        "The concept of 'an eye for an eye' (Qisas) and blood money (Diyat)",
+        "Capital punishment for all crimes",
+        "Life imprisonment for economic crimes",
+        "Community service as primary punishment"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 8,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "Blasphemy laws in Pakistan were strengthened during which decade?",
+      "answers": ["The 1980s", "The 1970s", "The 1990s", "The 2000s"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 8,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "What is the punishment for insulting Islam or the Prophet Muhammad (PBUH) under blasphemy laws?",
+      "answers": [
+        "Death or life imprisonment",
+        "Fine and public apology",
+        "Community service only",
+        "Deportation from the country"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 8,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following best describes Pakistan's ideological framework?",
+      "answers": [
+        "An Islamic system emphasizing Tawhid, democracy based on consultation, and social justice",
+        "A purely secular and Western-oriented governance model",
+        "A military-dominated authoritarian system",
+        "A feudal monarchy with absolute power"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 4,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "What is meant by 'Unity of the Muslim Ummah' in Pakistan's ideology?",
+      "answers": [
+        "Pakistan aims to foster solidarity among Muslim nations and support global Islamic causes",
+        "All Muslim-majority countries should merge into one nation",
+        "Only Pakistani Muslims should unite nationally",
+        "Elimination of borders between Islamic countries"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 5,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "How does Pakistan's ideology address minority rights?",
+      "answers": [
+        "Islam encourages the protection and fair treatment of non-Muslim minorities",
+        "Minorities have no rights in an Islamic state",
+        "Minorities must convert to Islam for citizenship",
+        "Minorities can only hold limited economic roles"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 5,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "A government's structure typically involves the separation of powers into how many main branches?",
+      "answers": [
+        "Three: legislative, executive, and judicial",
+        "Two: executive and legislative",
+        "Four: executive, legislative, judicial, and military",
+        "Five: including administrative and ceremonial branches"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 2,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What is the role of the legislative branch in government?",
+      "answers": [
+        "To make laws",
+        "To enforce laws",
+        "To interpret laws",
+        "To implement executive orders"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 2,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What is the primary role of the President in Pakistan's government structure?",
+      "answers": [
+        "The ceremonial head of state with limited powers",
+        "The head of government responsible for appointing ministers",
+        "The head of the military forces",
+        "The chief judge of the Supreme Court"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 3,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Who is responsible for appointing ministers and overseeing the administration in Pakistan?",
+      "answers": [
+        "The Prime Minister",
+        "The President",
+        "The Chief Justice",
+        "The Defense Minister"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 3,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Pakistan's Parliament is a bicameral legislature consisting of:",
+      "answers": [
+        "National Assembly (lower house) and Senate (upper house)",
+        "House of Commons and House of Lords",
+        "Congress and Senate",
+        "Federal Assembly and Provincial Council"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 3,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Which house of Parliament comprises elected representatives?",
+      "answers": [
+        "National Assembly",
+        "Senate",
+        "Both equally",
+        "Provincial Assembly"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 3,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What does the Senate represent in Pakistan's Parliament?",
+      "answers": [
+        "The interests of provinces",
+        "Military representation",
+        "Judicial authority",
+        "Business community interests"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 3,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What is the primary responsibility of the Supreme Court in Pakistan?",
+      "answers": [
+        "Interpreting the Constitution and laws",
+        "Making legislative decisions",
+        "Enforcing executive orders",
+        "Managing provincial administrations"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 3,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What role do High Courts play in Pakistan's judicial system?",
+      "answers": [
+        "Hearing cases and appeals at the provincial level",
+        "Making constitutional amendments",
+        "Appointing judges to lower courts only",
+        "Managing municipal corporations"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 3,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Who are the heads of provincial governments in Pakistan?",
+      "answers": [
+        "Chief Ministers",
+        "Provincial Governors appointed by the President",
+        "Elected provincial legislators",
+        "Military commanders of each province"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 4,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What is the primary responsibility of local governments in Pakistan?",
+      "answers": [
+        "Delivering public services to communities",
+        "Formulating national policies",
+        "Managing international relations",
+        "Controlling federal finances"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 4,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is NOT a service typically provided by Municipal Corporations?",
+      "answers": [
+        "Managing national defense",
+        "Infrastructure and urban development",
+        "Solid waste management",
+        "Parks and recreation"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 4,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What is the literal meaning of the term 'democracy'?",
+      "answers": [
+        "Rule by the people",
+        "Rule by the elite",
+        "Rule by the military",
+        "Rule by religious leaders"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 5,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "The term 'democracy' is derived from the Greek words dēmos and kratos. What do these mean?",
+      "answers": [
+        "dēmos means 'people' and kratos means 'rule'",
+        "dēmos means 'rule' and kratos means 'people'",
+        "dēmos means 'justice' and kratos means 'law'",
+        "dēmos means 'order' and kratos means 'system'"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 5,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What did Abraham Lincoln say about democracy?",
+      "answers": [
+        "'Democracy is a rule of the people, for the people and by the people'",
+        "'Democracy is the rule of law and order'",
+        "'Democracy is government by the majority always'",
+        "'Democracy is an ancient system of governance'"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 5,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "In a democracy, how is political power secured?",
+      "answers": [
+        "By winning a fair election",
+        "By military force and coup d'état",
+        "By inheritance and hereditary succession",
+        "By wealth and corporate influence only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 6,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What freedom do newspapers enjoy in a democratic system?",
+      "answers": [
+        "Freedom to print the truth and criticize the government when mistakes are made",
+        "Complete control over all media outlets",
+        "State-mandated propaganda only",
+        "Restricted reporting on government activities"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 6,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "In a democracy, compared to an autocracy, there is usually:",
+      "answers": [
+        "Less control over films and books people can enjoy",
+        "Stricter censorship of all media",
+        "Government regulation of all entertainment",
+        "Complete prohibition of cultural expressions"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 6,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "In a democratic system, people have which fundamental freedom?",
+      "answers": [
+        "Freedom to join clubs, political parties, and other groups",
+        "Freedom restricted to government-approved organizations",
+        "No freedom of association permitted",
+        "Freedom only in economic matters"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 6,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is a complication in implementing democracy?",
+      "answers": [
+        "Determining where democracy should be established (town, city, country, etc.)",
+        "Democracy works equally in all situations",
+        "No complications exist in democracy",
+        "Everyone automatically understands democracy"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 7,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "A key question regarding democratic participation is:",
+      "answers": [
+        "Should everyone participate or only adults?",
+        "Only children should vote",
+        "Age is irrelevant for participation",
+        "Military should decide participation"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 7,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "According to democratic theory, when should minorities be able to influence policy?",
+      "answers": [
+        "Sometimes minorities should be empowered to block or overcome majority rule",
+        "Minorities should have no say whatsoever",
+        "Majority rule should always prevail without exception",
+        "Only wealthy minorities should influence policy"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 8,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What constitutes a proper majority in democratic decision-making?",
+      "answers": [
+        "Majority of voters or a majority of all citizens (varying by context)",
+        "Always majority of all citizens regardless of voter registration",
+        "Always majority of voters regardless of population",
+        "No specific majority needed"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 8,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "How is dictatorship defined?",
+      "answers": [
+        "A form of government where absolute power is concentrated in a dictator or small clique",
+        "A temporary government system for crisis management",
+        "A democratic system with a single president",
+        "Government run by elected representatives"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 9,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "The term 'dictatorship' comes from Latin and originally designated:",
+      "answers": [
+        "A temporary magistrate granted extraordinary powers to deal with state crises",
+        "A permanent ruler with hereditary power",
+        "A military commander with absolute authority",
+        "An elected official with unlimited terms"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 9,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "In a dictatorship, who typically has total control?",
+      "answers": [
+        "Just one leader who has total control over the party and the country",
+        "Multiple political parties and leaders",
+        "The people through democratic voting",
+        "An international council"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 10,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "How does a dictatorship control the state?",
+      "answers": [
+        "The government tightly controls all aspects and often bans or tightly controls groups and meetings",
+        "The government allows complete freedom of assembly",
+        "Limited government control with public oversight",
+        "No control mechanisms exist"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 10,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What is the stance of a dictatorship toward individual rights?",
+      "answers": [
+        "It completely disregards the rights of individual citizens",
+        "It upholds individual rights as primary",
+        "It balances individual and collective rights",
+        "It focuses exclusively on business rights"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 10,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "How many political parties typically exist in a dictatorship?",
+      "answers": [
+        "Only one party – all opposition is destroyed and banned",
+        "Multiple competing parties",
+        "Two major parties",
+        "No formal parties at all"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 10,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What does a dictatorship control in terms of media and information?",
+      "answers": [
+        "Every element including radio, cinema, and newspapers",
+        "No control over media",
+        "Only newspapers, not broadcast media",
+        "Only military-related information"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 10,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What year did East Pakistan separate to become Bangladesh?",
+      "answers": ["1971", "1970", "1972", "1973"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 12,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What was a major cause of resentment in East Pakistan regarding language?",
+      "answers": [
+        "The imposition of Urdu as the sole national language, ignoring Bengali",
+        "The promotion of English language",
+        "The use of multiple languages equally",
+        "No language policy existed"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 12,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "In the 1970 general elections, how many seats did the Awami League win?",
+      "answers": [
+        "160 of 162 East Pakistani seats (out of 300 total)",
+        "80 of 300 total seats",
+        "150 of 200 seats",
+        "100 of 150 seats"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 13,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Who were the major West Pakistani leaders that refused to transfer power to the Awami League?",
+      "answers": [
+        "President Yahya Khan and Zulfikar Ali Bhutto",
+        "Sheikh Mujibur Rahman and Nurul Amin",
+        "Liaquat Ali Khan and Muhammad Ali Jinnah",
+        "Zia-ul-Haq and Muhammad Iqbal"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 13,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "How many Pakistani forces surrendered during the Bangladesh Liberation War?",
+      "answers": [
+        "Almost 90,000",
+        "About 50,000",
+        "Approximately 120,000",
+        "Around 30,000"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 14,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "How much solar radiation does Pakistan receive per day on average?",
+      "answers": [
+        "5.3 to 6.0 kWh/m²/day",
+        "3.0 to 4.0 kWh/m²/day",
+        "7.0 to 8.0 kWh/m²/day",
+        "2.0 to 3.0 kWh/m²/day"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 2,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Pakistan targets what percentage of renewable energy by 2030?",
+      "answers": ["30%", "50%", "20%", "40%"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 2,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Approximately how many sunny days per year does Pakistan receive?",
+      "answers": [
+        "Over 250–300 days",
+        "About 150–200 days",
+        "Around 100–150 days",
+        "Less than 100 days"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 2,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "If fully tapped, Pakistan's estimated solar energy potential exceeds:",
+      "answers": [
+        "2.9 million MW",
+        "1.5 million MW",
+        "5 million MW",
+        "0.5 million MW"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 2,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What is the capacity of the Quaid-e-Azam Solar Park in Bahawalpur?",
+      "answers": ["100-1000 MW", "50-100 MW", "1000-2000 MW", "10-50 MW"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 2,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Which region of Pakistan has the Gharo–Jhimpir wind corridor?",
+      "answers": [
+        "Sindh and Balochistan coast",
+        "Northern Punjab",
+        "Khyber Pakhtunkhwa",
+        "Gilgit-Baltistan"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 4,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What is the wind potential of the Gharo–Jhimpir corridor?",
+      "answers": [
+        "Over 50,000 MW",
+        "Around 20,000 MW",
+        "Approximately 80,000 MW",
+        "About 10,000 MW"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 4,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Which major rivers in Pakistan are harnessed for hydroelectric power?",
+      "answers": [
+        "The Indus, Jhelum, and Chenab",
+        "The Sutlej, Ravi, and Beas",
+        "The Tigris and Euphrates",
+        "The Ganges, Brahmaputra, and Meghna"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 4,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is a major hydroelectric dam in Pakistan?",
+      "answers": [
+        "Tarbela, Mangla, and Neelum-Jhelum dams",
+        "Hoover, Glen Canyon, and Boulder dams",
+        "Aswan High Dam and Three Gorges",
+        "Itaipu and Guri dams"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 4,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What sources are used for biomass and biogas in Pakistan?",
+      "answers": [
+        "Agriculture waste, livestock manure, and crop residues",
+        "Only industrial waste",
+        "Exclusively petroleum products",
+        "Only urban garbage"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 6,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Which type of coal reserves are found in the Thar Desert?",
+      "answers": [
+        "Lignite",
+        "Bituminous coal",
+        "Anthracite coal",
+        "Coke and char"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 7,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "The Thar coalfields are one of the largest:",
+      "answers": [
+        "Lignite coal reserves in the world",
+        "Oil reserves globally",
+        "Natural gas deposits internationally",
+        "Uranium reserves on Earth"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 7,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Which major salt mine is located in Punjab, Pakistan?",
+      "answers": [
+        "Khewra Salt Mine (world's second-largest)",
+        "Dead Sea salt mines",
+        "Wieliczka salt mines",
+        "Turpan salt depression"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 9,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Where is the Reko Diq project, which contains copper and gold deposits?",
+      "answers": [
+        "In Chagai district, Balochistan",
+        "In Lahore, Punjab",
+        "In Peshawar, Khyber Pakhtunkhwa",
+        "In Karachi, Sindh"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 9,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What is Pakistan's total installed nuclear power capacity as of 2025?",
+      "answers": ["~3,530 MW", "~2,000 MW", "~5,000 MW", "~1,500 MW"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 10,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What percentage of Pakistan's total electricity generation comes from nuclear energy?",
+      "answers": [
+        "Around 10–12%",
+        "About 5–7%",
+        "Approximately 20–25%",
+        "About 1–3%"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 10,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What is PAEC's target for nuclear power generation by 2030?",
+      "answers": ["8,800 MW", "5,000 MW", "10,000 MW", "3,000 MW"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 10,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What is a major challenge for nuclear energy development in Pakistan?",
+      "answers": [
+        "Limited domestic uranium resources",
+        "Too much uranium available",
+        "Excess power generation capacity",
+        "No public support"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 10,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Agriculture contributes approximately what percentage to Pakistan's GDP?",
+      "answers": ["~20% of GDP", "~5% of GDP", "~40% of GDP", "~10% of GDP"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 12,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What percentage of Pakistan's labor force is employed in agriculture?",
+      "answers": [
+        "~38% of the labor force",
+        "~15% of the labor force",
+        "~60% of the labor force",
+        "~25% of the labor force"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 12,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is NOT a major crop in Pakistan?",
+      "answers": [
+        "Tea and coffee",
+        "Wheat, rice, cotton, sugarcane, and maize",
+        "Rice",
+        "Sugarcane"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 12,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What percentage of GDP do mineral resources contribute directly?",
+      "answers": ["~2.5%", "~1%", "~5%", "~10%"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 13,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What percentage of Pakistan's total land area consists of forests?",
+      "answers": ["~5%", "~10%", "~15%", "~20%"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 14,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What is Pakistan's major source of water resources?",
+      "answers": [
+        "The Indus River System",
+        "Groundwater and aquifers only",
+        "Rainfall and snow exclusively",
+        "Coastal desalination only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 15,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What percentage of Pakistan's water is used for irrigation?",
+      "answers": ["90%", "70%", "60%", "50%"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 15,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "How many billion tons of coal reserves exist in Thar?",
+      "answers": [
+        "Over 175 billion tons",
+        "About 100 billion tons",
+        "Around 50 billion tons",
+        "Approximately 200 billion tons"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 16,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What is Pakistan's coastline length?",
+      "answers": [
+        "Over 1,000 km",
+        "Around 500 km",
+        "Approximately 1,500 km",
+        "About 2,000 km"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 17,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Fisheries contribute what percentage to Pakistan's GDP?",
+      "answers": ["~1%", "~5%", "~10%", "~3%"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 17,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What is Net Metering Regulation according to NEPRA (2015)?",
+      "answers": [
+        "Consumers with solar or wind systems can sell excess power to the grid",
+        "All electricity production is controlled by the government",
+        "Only large companies can generate power",
+        "Individual consumers cannot produce electricity"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 19,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "The Dasu Hydropower Project has a capacity of:",
+      "answers": ["4,320 MW", "2,000 MW", "5,500 MW", "1,500 MW"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 18,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "What does GDP (Gross Domestic Product) measure?",
+      "answers": [
+        "The total monetary value of all goods and services produced within a country's borders",
+        "The value of all exports only",
+        "The total wealth of all citizens",
+        "The government's annual revenue"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 2,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What is GDP per capita used to indicate?",
+      "answers": [
+        "The standard of living",
+        "The total population size",
+        "The birth rate",
+        "The education level only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 2,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "GNP differs from GDP in that it measures:",
+      "answers": [
+        "Total value of goods/services by citizens anywhere in the world",
+        "Production within borders only",
+        "Exports minus imports",
+        "Government spending only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 3,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "A Pakistani engineer working in Saudi Arabia sends money home. This income is part of:",
+      "answers": [
+        "Pakistan's GNP",
+        "Saudi Arabia's GNP",
+        "Pakistan's GDP",
+        "International trade statistics only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 3,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What does the unemployment rate measure?",
+      "answers": [
+        "The percentage of jobless people actively looking for work out of the working population",
+        "Total number of people without jobs",
+        "The percentage of population not in school",
+        "The number of retired workers"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 4,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "Who is NOT counted in the unemployment rate?",
+      "answers": [
+        "People who have stopped looking for work (discouraged workers)",
+        "Recent graduates seeking jobs",
+        "Laid-off workers actively job-hunting",
+        "People between jobs"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 4,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What does Labor Force Participation Rate (LFPR) measure?",
+      "answers": [
+        "The percentage of working-age population actively working or looking for work",
+        "Only employed persons",
+        "Unemployed persons only",
+        "Total population of a country"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 5,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "In the given example with 80 million working-age population and 50 million in labor force, the LFPR is:",
+      "answers": ["62.5%", "50%", "80%", "37.5%"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 5,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What does the trade balance show?",
+      "answers": [
+        "Whether a country sells more than it buys or buys more than it sells",
+        "Total government spending",
+        "The difference between GDP and GNP",
+        "Employment statistics only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 5,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "Which is the largest industry in Pakistan?",
+      "answers": [
+        "Textiles and Apparel",
+        "Information Technology",
+        "Agriculture",
+        "Automobile Industry"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 6,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What percentage of Pakistan's exports does the textile industry account for?",
+      "answers": ["Over 60%", "About 40%", "Around 30%", "Less than 20%"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 6,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What percentage of Pakistan's GDP does agriculture contribute?",
+      "answers": ["About 20%", "About 10%", "About 30%", "About 5%"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 6,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What percentage of Pakistan's labor force is employed in agriculture?",
+      "answers": ["Nearly 40%", "About 20%", "About 50%", "About 15%"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 6,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What characterizes Pakistan's oil and gas situation?",
+      "answers": [
+        "Domestic production is limited with heavy reliance on imports",
+        "Unlimited domestic production",
+        "No need for any imports",
+        "Complete export-based economy"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 7,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "Which of the following is NOT mentioned as an international brand operating in Pakistan's automobile sector?",
+      "answers": ["Tesla", "Toyota, Suzuki, Kia, and Hyundai", "Suzuki", "Kia"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 7,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "How many pharmaceutical companies operate in Pakistan?",
+      "answers": [
+        "Over 750 companies",
+        "Around 300 companies",
+        "About 1,000 companies",
+        "Less than 100 companies"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 7,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "Pakistan's Information Technology sector is characterized as:",
+      "answers": [
+        "Rapidly growing export sector and major outsourcing and freelancing hub",
+        "Declining industry",
+        "Limited to domestic use only",
+        "Fully developed without growth potential"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 8,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What percentage of Pakistan's GDP does the industrial sector contribute?",
+      "answers": [
+        "Around 19–21%",
+        "About 10–15%",
+        "Around 30–35%",
+        "Less than 5%"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 9,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What is a major economic contribution of industries in Pakistan?",
+      "answers": [
+        "Foreign exchange earnings from exports like textiles, garments, leather, and sports goods",
+        "Only domestic employment",
+        "Tax revenue exclusively",
+        "Infrastructure development only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 9,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What economic zones have been developed under CPEC?",
+      "answers": [
+        "Special Economic Zones (SEZs)",
+        "Agricultural zones only",
+        "Residential development zones",
+        "Military restricted zones"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 10,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "Which is NOT a major challenge for Pakistan's industrial sector?",
+      "answers": [
+        "Energy crisis",
+        "Too much advanced technology",
+        "Poor infrastructure",
+        "Limited access to finance"
+      ],
+      "correct": 1,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 12,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What is a consequence of unreliable electricity and gas supply?",
+      "answers": [
+        "Disruption of industrial operations and reduced competitiveness",
+        "Improved efficiency",
+        "Lower production costs",
+        "Increased exports"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 12,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What technological challenge do most Pakistani industries face?",
+      "answers": [
+        "Use of outdated machinery and manual processes",
+        "Too much automation",
+        "Over-reliance on AI systems",
+        "Excessive technological advancement"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 13,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "China is Pakistan's major source of:",
+      "answers": [
+        "Machinery, electronics, and raw materials",
+        "Agricultural products",
+        "Military equipment only",
+        "Petroleum products exclusively"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 16,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What is one of the largest markets for Pakistani textile and garment exports?",
+      "answers": ["The United States", "Japan", "Australia", "Brazil"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 16,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What is the UAE's role in Pakistan's trade?",
+      "answers": [
+        "Important for both imports (oil, petroleum) and exports (food, textiles); also a hub for re-exporting",
+        "Only a source of exports",
+        "Only a destination for imports",
+        "No significant trade relationship"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 16,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "By what percentage did Pakistan's exports fall in April 2025 compared to April 2024?",
+      "answers": ["19%", "10%", "25%", "15%"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 19,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What is the expected size of Pakistan's e-commerce market by 2025?",
+      "answers": ["$6.7 billion", "$3 billion", "$10 billion", "$2 billion"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 20,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "Which platform is the leading e-commerce platform in Pakistan?",
+      "answers": ["Daraz", "Amazon", "eBay", "Alibaba"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 20,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What percentage of Pakistan's e-commerce transactions use Cash on Delivery (COD)?",
+      "answers": ["About 95%", "About 50%", "About 75%", "About 30%"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 20,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "What is the definition of foreign policy?",
+      "answers": [
+        "Principles, strategies, and actions adopted by a state in relations with other countries",
+        "Internal government policies and laws",
+        "Military defense strategies only",
+        "International trade agreements exclusively"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 2,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "Which of the following is NOT a key objective of foreign policy?",
+      "answers": [
+        "Domestic population control",
+        "Protect national sovereignty and territorial integrity",
+        "Promote economic development",
+        "Maintain national security"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 2,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "What are Pakistan's foreign policy principles?",
+      "answers": [
+        "Sovereignty, peaceful coexistence, mutual respect, self-determination, and regional/global peace",
+        "Territorial expansion and military dominance",
+        "Economic colonization of other nations",
+        "Unilateral decision-making"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 2,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "Which of the following is a major purpose of foreign policy?",
+      "answers": [
+        "National Security – protect from external threats",
+        "Domestic taxation",
+        "Internal policing",
+        "Population census"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 3,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "What is one of the most effective instruments of foreign policy?",
+      "answers": [
+        "Trade",
+        "Military force exclusively",
+        "Propaganda",
+        "Cultural suppression"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 5,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "Which major project has strengthened Pakistan-China economic cooperation?",
+      "answers": [
+        "China-Pakistan Economic Corridor (CPEC)",
+        "Pakistan-USA Free Trade Agreement",
+        "Indo-Pakistani Economic Zone",
+        "Gulf Cooperation Council Pact"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 5,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "What does defense cooperation between countries include?",
+      "answers": [
+        "Military training, joint exercises, defense agreements, and intelligence sharing",
+        "Economic trade only",
+        "Cultural exchange programs",
+        "Diplomatic visits exclusively"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 7,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "How is education used as a tool of foreign policy?",
+      "answers": [
+        "Through student exchange programs, scholarships, and academic cooperation",
+        "By restricting international education",
+        "Eliminating foreign scholarships",
+        "Prohibiting international research"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 8,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "What are alliances in the context of foreign policy?",
+      "answers": [
+        "Formal or informal partnerships among countries for security and economic collaboration",
+        "Military occupations of territories",
+        "Economic colonization agreements",
+        "Temporary trade suspensions"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 8,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "Which is NOT a challenge mentioned for Pakistan's foreign policy?",
+      "answers": [
+        "Excess economic wealth",
+        "Regional Security Issues",
+        "Terrorism and Extremism",
+        "Economic Constraints"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 9,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "What is a specific challenge regarding Pakistan's regional security?",
+      "answers": [
+        "Tensions with neighboring countries and border management challenges",
+        "Complete peace with all neighbors",
+        "No border issues",
+        "Universal international support"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 9,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "How does climate change affect Pakistan's foreign policy?",
+      "answers": [
+        "Floods, droughts, and environmental challenges require international cooperation",
+        "No impact on foreign policy",
+        "Only affects domestic policies",
+        "Irrelevant to international relations"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 10,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "What can cause inconsistency in Pakistan's foreign policy?",
+      "answers": [
+        "Domestic political instability and political changes",
+        "Economic strength",
+        "Military readiness",
+        "Geographic location"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 10,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "What is the primary goal of balancing relations among major powers?",
+      "answers": [
+        "Managing geopolitical competition",
+        "Favoring one power exclusively",
+        "Isolating all major powers",
+        "Economic domination"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 10,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "Which of the following best summarizes Pakistan's foreign policy approach?",
+      "answers": [
+        "Balancing security, economic interests, and international cooperation while managing regional tensions",
+        "Aggressive expansionism",
+        "Complete isolation from the world",
+        "Unconditional support to one ally"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 2,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "What is topography?",
+      "answers": [
+        "The study and description of physical features of the earth's surface",
+        "The study of climate patterns",
+        "The analysis of population distribution",
+        "The measurement of ocean depths"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 2,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is NOT a major element of topography?",
+      "answers": ["Population density", "Mountains", "Rivers", "Deserts"],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 2,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "What is the height of K2 mountain?",
+      "answers": [
+        "8,611 meters",
+        "7,500 meters",
+        "9,000 meters",
+        "6,800 meters"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 4,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which mountain ranges are found in Pakistan?",
+      "answers": [
+        "Karakoram, Himalayas, Hindu Kush, Sulaiman, and Kirthar ranges",
+        "Andes and Rocky Mountains",
+        "Alps and Carpathians",
+        "Appalachian and Sierra Nevada"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 4,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "What is the Potohar Plateau located between?",
+      "answers": [
+        "The Indus and Jhelum rivers",
+        "The Tigris and Euphrates",
+        "The Sutlej and Ravi",
+        "The Arabian Sea and Punjab"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 5,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which plateau covers most of Balochistan?",
+      "answers": [
+        "Baluchistan Plateau",
+        "Potohar Plateau",
+        "Tibetan Plateau",
+        "Colorado Plateau"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 5,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "The Indus Plain was formed by:",
+      "answers": [
+        "Deposition of fertile alluvial soil brought by the Indus River and its tributaries",
+        "Volcanic eruptions",
+        "Tectonic plate movements",
+        "Glacial erosion only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 6,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which is the largest desert in Pakistan?",
+      "answers": [
+        "Thar Desert",
+        "Cholistan Desert",
+        "Thal Desert",
+        "Kharan Desert"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 7,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "In which province is the Cholistan Desert located?",
+      "answers": [
+        "Southern Punjab",
+        "Sindh",
+        "Balochistan",
+        "Khyber Pakhtunkhwa"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 7,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "What is Pakistan's total coastline length?",
+      "answers": [
+        "About 1,000 kilometers",
+        "About 500 kilometers",
+        "About 1,500 kilometers",
+        "About 2,000 kilometers"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 8,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is a major port in Pakistan?",
+      "answers": [
+        "Port of Karachi, Port Qasim, and Gwadar port",
+        "Port of Shanghai",
+        "Port of Singapore",
+        "Port of Rotterdam"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 8,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "What characterizes the Mountain Climate zone in Pakistan?",
+      "answers": [
+        "Long, cold winters with heavy snowfall and short, cool summers",
+        "Hot and arid conditions",
+        "Tropical monsoon climate",
+        "Temperate all year round"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 10,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which climate zone covers most of Balochistan, southern Punjab, and Sindh?",
+      "answers": [
+        "Arid and Semi-Arid Climate",
+        "Mountain Climate",
+        "Moderate Climate",
+        "Coastal Climate"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 10,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "What is a major climatic challenge in Pakistan?",
+      "answers": [
+        "Rising temperatures, water scarcity, floods, droughts, and glacier melting",
+        "Excess rainfall",
+        "Too much groundwater",
+        "Permanent ice coverage"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 12,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which sustainable management practice involves using water-efficient techniques?",
+      "answers": [
+        "Water Conservation through drip irrigation and rainwater harvesting",
+        "Unlimited water use",
+        "Desertification acceleration",
+        "Glacier destruction"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 14,
+        "name": "Environment of Pakistan"
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PST MCQs Quiz</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="app" class="app">
+
+  <!-- HOME VIEW -->
+  <section id="view-home" class="view">
+    <header class="app-header">
+      <h1>Pakistan Studies MCQs</h1>
+      <p class="subtitle">Practice quizzes built from your lecture slides</p>
+    </header>
+
+    <div id="resume-banner" class="resume-banner hidden">
+      <div class="resume-text">
+        <strong>You have a paused Full Quiz</strong>
+        <span id="resume-progress-text"></span>
+      </div>
+      <button id="btn-resume-full" class="btn btn-accent">Resume Previous Full Quiz</button>
+    </div>
+
+    <div class="option-grid">
+      <button class="option-card" id="btn-simulate-quiz">
+        <span class="option-title">Simulate Quiz</span>
+        <span class="option-desc">100 random questions &middot; 45 min timer &middot; scored, no going back</span>
+      </button>
+      <button class="option-card" id="btn-full-quiz">
+        <span class="option-title">Full Quiz</span>
+        <span class="option-desc">All 150 questions &middot; no timer &middot; browse back and forth</span>
+      </button>
+      <button class="option-card" id="btn-read-sources">
+        <span class="option-title">Read Sources</span>
+        <span class="option-desc">Read each lecture in a clean, formatted view</span>
+      </button>
+    </div>
+
+    <div class="history-entry-point">
+      <button id="btn-view-history" class="btn btn-ghost">View Simulated Quiz History</button>
+    </div>
+  </section>
+
+  <!-- QUIZ VIEW -->
+  <section id="view-quiz" class="view hidden">
+    <div class="quiz-topbar">
+      <span id="quiz-progress" class="quiz-progress"></span>
+      <span id="quiz-timer" class="quiz-timer hidden"></span>
+    </div>
+
+    <div class="question-card">
+      <p id="question-text" class="question-text"></p>
+      <div id="answers-list" class="answers-list"></div>
+      <div id="source-info" class="source-info hidden"></div>
+    </div>
+
+    <div class="quiz-controls">
+      <button id="btn-exit-quiz" class="btn btn-ghost btn-exit">Exit Quiz</button>
+      <button id="btn-prev" class="btn btn-ghost hidden">&larr; Previous</button>
+      <button id="btn-next" class="btn btn-secondary">Next &rarr;</button>
+      <button id="btn-submit-quiz" class="btn btn-accent">Submit Quiz</button>
+    </div>
+  </section>
+
+  <!-- RESULT VIEW -->
+  <section id="view-result" class="view hidden">
+    <div class="result-card">
+      <h2 id="result-title">Quiz Completed!</h2>
+      <div id="result-score" class="result-score"></div>
+      <div id="result-details" class="result-details"></div>
+      <button id="btn-back-home" class="btn btn-accent">Take Another Quiz</button>
+    </div>
+  </section>
+
+  <!-- SOURCES LIST VIEW -->
+  <section id="view-sources-list" class="view hidden">
+    <header class="app-header">
+      <button id="btn-sources-back-home" class="btn btn-ghost btn-small back-btn">&larr; Home</button>
+      <h1>Read Sources</h1>
+      <p class="subtitle">Choose a lecture to read</p>
+    </header>
+    <div id="sources-grid" class="option-grid"></div>
+  </section>
+
+  <!-- SOURCE READER VIEW -->
+  <section id="view-source-reader" class="view hidden">
+    <header class="app-header">
+      <button id="btn-reader-back" class="btn btn-ghost btn-small back-btn">&larr; Sources</button>
+      <h1 id="reader-title"></h1>
+    </header>
+    <div id="reader-content" class="reader-content"></div>
+  </section>
+
+</div>
+
+<!-- Confirm modal -->
+<div id="modal-overlay" class="modal-overlay hidden">
+  <div class="modal">
+    <p id="modal-text"></p>
+    <div class="modal-actions">
+      <button id="modal-cancel" class="btn btn-ghost">Cancel</button>
+      <button id="modal-confirm" class="btn btn-accent">Confirm</button>
+    </div>
+  </div>
+</div>
+
+<!-- Simulated quiz history modal -->
+<div id="history-modal-overlay" class="modal-overlay hidden">
+  <div class="modal modal-history">
+    <h2 class="modal-history-title">Simulated Quiz History</h2>
+    <div id="history-modal-list" class="history-list history-list-scroll"></div>
+    <div class="modal-actions modal-actions-split">
+      <button id="btn-clear-history" class="btn btn-ghost btn-small">Clear History</button>
+      <button id="btn-close-history" class="btn btn-accent">Close</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/data.js"></script>
+<script src="js/sources.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
