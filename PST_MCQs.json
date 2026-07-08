@@ -137,7 +137,12 @@
     },
     {
       "question": "The Objective Resolution was declared in which year?",
-      "answers": ["1949", "1947", "1956", "1973"],
+      "answers": [
+        "1949",
+        "1947",
+        "1956",
+        "1973"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-10.md",
@@ -267,7 +272,12 @@
     },
     {
       "question": "When were the Hudood Ordinances introduced in Pakistan?",
-      "answers": ["1979", "1971", "1985", "1990"],
+      "answers": [
+        "1979",
+        "1971",
+        "1985",
+        "1990"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-10.md",
@@ -292,7 +302,12 @@
     },
     {
       "question": "Blasphemy laws in Pakistan were strengthened during which decade?",
-      "answers": ["The 1980s", "The 1970s", "The 1990s", "The 2000s"],
+      "answers": [
+        "The 1980s",
+        "The 1970s",
+        "The 1990s",
+        "The 2000s"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-10.md",
@@ -812,7 +827,12 @@
     },
     {
       "question": "What year did East Pakistan separate to become Bangladesh?",
-      "answers": ["1971", "1970", "1972", "1973"],
+      "answers": [
+        "1971",
+        "1970",
+        "1972",
+        "1973"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-12.md",
@@ -897,7 +917,12 @@
     },
     {
       "question": "Pakistan targets what percentage of renewable energy by 2030?",
-      "answers": ["30%", "50%", "20%", "40%"],
+      "answers": [
+        "30%",
+        "50%",
+        "20%",
+        "40%"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-13.md",
@@ -937,7 +962,12 @@
     },
     {
       "question": "What is the capacity of the Quaid-e-Azam Solar Park in Bahawalpur?",
-      "answers": ["100-1000 MW", "50-100 MW", "1000-2000 MW", "10-50 MW"],
+      "answers": [
+        "100-1000 MW",
+        "50-100 MW",
+        "1000-2000 MW",
+        "10-50 MW"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-13.md",
@@ -1082,7 +1112,12 @@
     },
     {
       "question": "What is Pakistan's total installed nuclear power capacity as of 2025?",
-      "answers": ["~3,530 MW", "~2,000 MW", "~5,000 MW", "~1,500 MW"],
+      "answers": [
+        "~3,530 MW",
+        "~2,000 MW",
+        "~5,000 MW",
+        "~1,500 MW"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-13.md",
@@ -1107,7 +1142,12 @@
     },
     {
       "question": "What is PAEC's target for nuclear power generation by 2030?",
-      "answers": ["8,800 MW", "5,000 MW", "10,000 MW", "3,000 MW"],
+      "answers": [
+        "8,800 MW",
+        "5,000 MW",
+        "10,000 MW",
+        "3,000 MW"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-13.md",
@@ -1132,7 +1172,12 @@
     },
     {
       "question": "Agriculture contributes approximately what percentage to Pakistan's GDP?",
-      "answers": ["~20% of GDP", "~5% of GDP", "~40% of GDP", "~10% of GDP"],
+      "answers": [
+        "~20% of GDP",
+        "~5% of GDP",
+        "~40% of GDP",
+        "~10% of GDP"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-13.md",
@@ -1172,7 +1217,12 @@
     },
     {
       "question": "What percentage of GDP do mineral resources contribute directly?",
-      "answers": ["~2.5%", "~1%", "~5%", "~10%"],
+      "answers": [
+        "~2.5%",
+        "~1%",
+        "~5%",
+        "~10%"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-13.md",
@@ -1182,7 +1232,12 @@
     },
     {
       "question": "What percentage of Pakistan's total land area consists of forests?",
-      "answers": ["~5%", "~10%", "~15%", "~20%"],
+      "answers": [
+        "~5%",
+        "~10%",
+        "~15%",
+        "~20%"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-13.md",
@@ -1207,7 +1262,12 @@
     },
     {
       "question": "What percentage of Pakistan's water is used for irrigation?",
-      "answers": ["90%", "70%", "60%", "50%"],
+      "answers": [
+        "90%",
+        "70%",
+        "60%",
+        "50%"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-13.md",
@@ -1247,7 +1307,12 @@
     },
     {
       "question": "Fisheries contribute what percentage to Pakistan's GDP?",
-      "answers": ["~1%", "~5%", "~10%", "~3%"],
+      "answers": [
+        "~1%",
+        "~5%",
+        "~10%",
+        "~3%"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-13.md",
@@ -1272,7 +1337,12 @@
     },
     {
       "question": "The Dasu Hydropower Project has a capacity of:",
-      "answers": ["4,320 MW", "2,000 MW", "5,500 MW", "1,500 MW"],
+      "answers": [
+        "4,320 MW",
+        "2,000 MW",
+        "5,500 MW",
+        "1,500 MW"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-13.md",
@@ -1387,7 +1457,12 @@
     },
     {
       "question": "In the given example with 80 million working-age population and 50 million in labor force, the LFPR is:",
-      "answers": ["62.5%", "50%", "80%", "37.5%"],
+      "answers": [
+        "62.5%",
+        "50%",
+        "80%",
+        "37.5%"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-14.md",
@@ -1427,7 +1502,12 @@
     },
     {
       "question": "What percentage of Pakistan's exports does the textile industry account for?",
-      "answers": ["Over 60%", "About 40%", "Around 30%", "Less than 20%"],
+      "answers": [
+        "Over 60%",
+        "About 40%",
+        "Around 30%",
+        "Less than 20%"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-14.md",
@@ -1437,7 +1517,12 @@
     },
     {
       "question": "What percentage of Pakistan's GDP does agriculture contribute?",
-      "answers": ["About 20%", "About 10%", "About 30%", "About 5%"],
+      "answers": [
+        "About 20%",
+        "About 10%",
+        "About 30%",
+        "About 5%"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-14.md",
@@ -1447,7 +1532,12 @@
     },
     {
       "question": "What percentage of Pakistan's labor force is employed in agriculture?",
-      "answers": ["Nearly 40%", "About 20%", "About 50%", "About 15%"],
+      "answers": [
+        "Nearly 40%",
+        "About 20%",
+        "About 50%",
+        "About 15%"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-14.md",
@@ -1472,7 +1562,12 @@
     },
     {
       "question": "Which of the following is NOT mentioned as an international brand operating in Pakistan's automobile sector?",
-      "answers": ["Tesla", "Toyota, Suzuki, Kia, and Hyundai", "Suzuki", "Kia"],
+      "answers": [
+        "Tesla",
+        "Toyota, Suzuki, Kia, and Hyundai",
+        "Suzuki",
+        "Kia"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-14.md",
@@ -1617,7 +1712,12 @@
     },
     {
       "question": "What is one of the largest markets for Pakistani textile and garment exports?",
-      "answers": ["The United States", "Japan", "Australia", "Brazil"],
+      "answers": [
+        "The United States",
+        "Japan",
+        "Australia",
+        "Brazil"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-14.md",
@@ -1642,7 +1742,12 @@
     },
     {
       "question": "By what percentage did Pakistan's exports fall in April 2025 compared to April 2024?",
-      "answers": ["19%", "10%", "25%", "15%"],
+      "answers": [
+        "19%",
+        "10%",
+        "25%",
+        "15%"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-14.md",
@@ -1652,7 +1757,12 @@
     },
     {
       "question": "What is the expected size of Pakistan's e-commerce market by 2025?",
-      "answers": ["$6.7 billion", "$3 billion", "$10 billion", "$2 billion"],
+      "answers": [
+        "$6.7 billion",
+        "$3 billion",
+        "$10 billion",
+        "$2 billion"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-14.md",
@@ -1662,7 +1772,12 @@
     },
     {
       "question": "Which platform is the leading e-commerce platform in Pakistan?",
-      "answers": ["Daraz", "Amazon", "eBay", "Alibaba"],
+      "answers": [
+        "Daraz",
+        "Amazon",
+        "eBay",
+        "Alibaba"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-14.md",
@@ -1672,7 +1787,12 @@
     },
     {
       "question": "What percentage of Pakistan's e-commerce transactions use Cash on Delivery (COD)?",
-      "answers": ["About 95%", "About 50%", "About 75%", "About 30%"],
+      "answers": [
+        "About 95%",
+        "About 50%",
+        "About 75%",
+        "About 30%"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-14.md",
@@ -1922,7 +2042,12 @@
     },
     {
       "question": "Which of the following is NOT a major element of topography?",
-      "answers": ["Population density", "Mountains", "Rivers", "Deserts"],
+      "answers": [
+        "Population density",
+        "Mountains",
+        "Rivers",
+        "Deserts"
+      ],
       "correct": 0,
       "source": {
         "file": "PST_Lecture-16.md",
@@ -2123,6 +2248,756 @@
         "file": "PST_Lecture-16.md",
         "slide": 14,
         "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "According to the purposes of foreign policy, which of the following falls under 'National Security'?",
+      "answers": [
+        "Maintain strong defense capabilities",
+        "Increase trade and investment",
+        "Develop friendly ties with other nations",
+        "Promote a positive image globally"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 3,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "Which purpose of foreign policy focuses on increasing trade and investment and accessing international markets?",
+      "answers": [
+        "Economic Growth",
+        "National Security",
+        "Diplomatic Relations",
+        "International Reputation"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 3,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "Which of the following is NOT among Pakistan's major trade partners mentioned as a foreign policy tool?",
+      "answers": [
+        "China",
+        "United States",
+        "Russia",
+        "Turkey"
+      ],
+      "correct": 2,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 5,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "What does foreign aid include, according to Pakistan's foreign policy tools?",
+      "answers": [
+        "Financial assistance, loans, technical support, and humanitarian assistance",
+        "Only military equipment",
+        "Free trade agreements only",
+        "Educational scholarships only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 6,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "Which of the following is a benefit of foreign aid mentioned in the slides?",
+      "answers": [
+        "Helps during natural disasters",
+        "Increases national debt permanently",
+        "Weakens diplomatic ties",
+        "Reduces trade with allies"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 6,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "Foreign aid has provided disaster relief in Pakistan during which type of events?",
+      "answers": [
+        "Floods and earthquakes",
+        "Wars and coups",
+        "Elections and referendums",
+        "Trade negotiations"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 6,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "Which of the following is NOT listed as an objective of alliances in foreign policy?",
+      "answers": [
+        "Cultural assimilation",
+        "Security cooperation",
+        "Economic collaboration",
+        "Political support"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 8,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "Which of the following is NOT listed as an economic constraint affecting Pakistan's foreign policy?",
+      "answers": [
+        "Trade surplus",
+        "Trade deficits",
+        "External debt",
+        "Dependence on foreign investment"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-15.md",
+        "slide": 9,
+        "name": "Pakistan's Foreign Policy"
+      }
+    },
+    {
+      "question": "GDP is best described as a measure of:",
+      "answers": [
+        "The total monetary value of goods and services produced within a country's borders",
+        "Total income earned by a country's citizens abroad",
+        "Total government tax revenue",
+        "Total exports minus imports"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 2,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "Which international bodies officially use Gross National Income (GNI)?",
+      "answers": [
+        "IMF and World Bank",
+        "United Nations and WHO",
+        "WTO and OECD",
+        "World Bank and WTO"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 3,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "If a country has 10 million people working and 1 million unemployed people looking for work, what is the unemployment rate?",
+      "answers": [
+        "9.1%",
+        "10%",
+        "1%",
+        "11%"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 4,
+        "name": "Pakistan's Current Economic Landscape"
+      }
+    },
+    {
+      "question": "The Jhimpir Wind Power project shown in the slides is primarily located in which region of Pakistan?",
+      "answers": [
+        "Sindh (Gharo–Jhimpir corridor)",
+        "Balochistan",
+        "Punjab",
+        "Khyber Pakhtunkhwa"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 5,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Jhimpir Wind Power is a well-known example of which renewable energy source in Pakistan?",
+      "answers": [
+        "Wind energy",
+        "Solar energy",
+        "Hydropower",
+        "Biomass"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 5,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "The Gharo–Jhimpir wind corridor is estimated to have a potential exceeding how many MW?",
+      "answers": [
+        "50,000 MW",
+        "5,000 MW",
+        "500 MW",
+        "100,000 MW"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 5,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "In which regions are Pakistan's oil and gas fields primarily located?",
+      "answers": [
+        "Sindh, Balochistan, and Khyber Pakhtunkhwa",
+        "Punjab and Kashmir only",
+        "Only Balochistan",
+        "Gilgit-Baltistan and Azad Kashmir"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 7,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "The Thar Coal Mine shown in the slides is located in which province?",
+      "answers": [
+        "Sindh",
+        "Balochistan",
+        "Punjab",
+        "Khyber Pakhtunkhwa"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 8,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Thar Desert coalfields are primarily known for containing which type of coal?",
+      "answers": [
+        "Lignite",
+        "Anthracite",
+        "Bituminous",
+        "Peat"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 8,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "The Thar Coal Mine highlights Pakistan's reserves of:",
+      "answers": [
+        "One of the largest lignite coal reserves in the world",
+        "The largest oil reserves in Asia",
+        "The largest natural gas reserves globally",
+        "Extensive gold deposits"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 8,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Which regions are known for gypsum, limestone, and marble deposits in Pakistan?",
+      "answers": [
+        "KP, Balochistan, and Punjab",
+        "Only Sindh",
+        "Only Gilgit-Baltistan",
+        "Azad Kashmir only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-13.md",
+        "slide": 9,
+        "name": "Resources of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is defined as 'large stretches of flat or gently rolling land' in Pakistan's topography?",
+      "answers": [
+        "Plains",
+        "Plateaus",
+        "Valleys",
+        "Deserts"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 3,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which landform is described as 'elevated flat areas' in the topography overview?",
+      "answers": [
+        "Plateaus",
+        "Mountains",
+        "Valleys",
+        "Deserts"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 3,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Low areas between hills or mountains are referred to as:",
+      "answers": [
+        "Valleys",
+        "Plains",
+        "Deserts",
+        "Plateaus"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 3,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which mountain range is located in Sindh?",
+      "answers": [
+        "Kirthar Range",
+        "Karakoram Range",
+        "Himalayas",
+        "Hindu Kush"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 4,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "What is a key importance of Pakistan's plateaus, as mentioned in the slides?",
+      "answers": [
+        "Mineral extraction and livestock farming",
+        "Coastal fishing and tourism",
+        "Rice and wheat cultivation",
+        "Glacier water storage"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 5,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "The Upper Indus Plain is mainly located in which province?",
+      "answers": [
+        "Punjab",
+        "Sindh",
+        "Balochistan",
+        "Khyber Pakhtunkhwa"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 6,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "What is the Indus Plain primarily known for producing?",
+      "answers": [
+        "Wheat, rice, cotton, and sugarcane",
+        "Coal and minerals only",
+        "Fish and seafood",
+        "Fruits from northern orchards"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 6,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which desert is located in central Punjab?",
+      "answers": [
+        "Thal Desert",
+        "Thar Desert",
+        "Cholistan Desert",
+        "Kharan Desert"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 7,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is a major coastal region of Pakistan?",
+      "answers": [
+        "Makran coast",
+        "Potohar region",
+        "Thar region",
+        "Hindu Kush region"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 8,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "How is climate defined in the context of Pakistan's environment?",
+      "answers": [
+        "The average weather conditions of a place over a long period of time",
+        "The daily temperature changes in a region",
+        "The amount of rainfall in a single season",
+        "The wind patterns during summer only"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 9,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Pakistan's diverse climate is primarily attributed to its:",
+      "answers": [
+        "Varied topography",
+        "Uniform flat terrain",
+        "Small geographic size",
+        "Consistent rainfall nationwide"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 9,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Pakistan's climate ranges from high mountains in the north to which type of regions in the south?",
+      "answers": [
+        "Deserts and coastal regions",
+        "Dense forests",
+        "Glacial valleys",
+        "Urban plateaus"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 9,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which cities are given as examples of the Mountain Climate zone?",
+      "answers": [
+        "Hunza, Skardu, and Chitral",
+        "Karachi and Gwadar",
+        "Lahore and Multan",
+        "Quetta and Sibi"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 10,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "The Moderate Climate zone in Pakistan is mainly found in:",
+      "answers": [
+        "Potohar Plateau and upper Punjab",
+        "Balochistan and southern Sindh",
+        "Gilgit-Baltistan",
+        "Thar Desert region"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 11,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which climate zone is influenced by sea breezes and found along the Arabian Sea?",
+      "answers": [
+        "Coastal Climate",
+        "Mountain Climate",
+        "Arid Climate",
+        "Moderate Climate"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 11,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Karachi and Gwadar are given as examples of which climate zone?",
+      "answers": [
+        "Coastal Climate",
+        "Moderate Climate",
+        "Mountain Climate",
+        "Arid and Semi-Arid Climate"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 11,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is listed as a consequence of rising temperatures in Pakistan?",
+      "answers": [
+        "Increased frequency of heatwaves",
+        "Reduced energy demand",
+        "Lower water demand",
+        "Decreased use of air conditioning"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 12,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Water scarcity in Pakistan is worsened mainly by:",
+      "answers": [
+        "Overuse of groundwater resources",
+        "Excess rainfall",
+        "Too many reservoirs",
+        "Reduced agricultural land"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-16.md",
+        "slide": 12,
+        "name": "Environment of Pakistan"
+      }
+    },
+    {
+      "question": "Which branch of government is responsible for enforcing laws?",
+      "answers": [
+        "Executive",
+        "Legislative",
+        "Judicial",
+        "Provincial"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 2,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following is a key question raised about who should participate in a democracy?",
+      "answers": [
+        "Should everyone participate or only adults?",
+        "Should democracy have a king?",
+        "Should courts elect the president?",
+        "Should elections be held every 10 years?"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 7,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Which question is raised regarding the long-term survival of democracies?",
+      "answers": [
+        "What conditions favor the continued existence of democracy?",
+        "How many parties should compete in elections?",
+        "Should voting be mandatory?",
+        "How should taxes be collected?"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 8,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Which policy attempted to merge the provinces of West Pakistan into one unit, further marginalizing East Pakistan?",
+      "answers": [
+        "One Unit Policy",
+        "Objective Resolution",
+        "Awami League Charter",
+        "Indus Water Treaty"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 12,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What was a major economic grievance of East Pakistan before 1971?",
+      "answers": [
+        "Unequal distribution of resources despite contributing largely to export earnings (jute)",
+        "Excessive industrial investment in East Pakistan",
+        "Overrepresentation in the central government",
+        "Too much control over national defense budget"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 13,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Which group did India support with training, weapons, and logistics during the 1971 crisis?",
+      "answers": [
+        "Mukti Bahini",
+        "Awami League",
+        "Pakistan Army",
+        "Frontier Corps"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 14,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "What was the name of India's 1971 military intervention in East Pakistan?",
+      "answers": [
+        "Bangladesh Liberation War",
+        "Kashmir Conflict",
+        "Indo-Pak War of 1965",
+        "Siachen Conflict"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 14,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Which US officials maintained close diplomatic ties with Pakistan's Yahya Khan during the 1971 crisis?",
+      "answers": [
+        "President Richard Nixon and Secretary of State Henry Kissinger",
+        "President Lyndon Johnson and George Marshall",
+        "President Jimmy Carter and Cyrus Vance",
+        "President Eisenhower and John Dulles"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 15,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Which US aircraft carrier was sent to the Bay of Bengal as a show of support for Pakistan?",
+      "answers": [
+        "USS Enterprise",
+        "USS Nimitz",
+        "USS Ford",
+        "USS Independence"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 15,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "How did China respond to Indian intervention in East Pakistan during the 1971 crisis?",
+      "answers": [
+        "Opposed it diplomatically but took no military action",
+        "Sent troops to support Pakistan",
+        "Formed a military alliance with India",
+        "Provided nuclear weapons to Pakistan"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-12.md",
+        "slide": 15,
+        "name": "Political Dynamics of Pakistan"
+      }
+    },
+    {
+      "question": "Which of the following best fits the definition of ideology as 'a system of beliefs, values, ideals... considered true, binding and practicable'?",
+      "answers": [
+        "Ideology in the positive sense",
+        "Ideology in the negative sense",
+        "A temporary political manifesto",
+        "A religious ritual"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 2,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "Ideology can be described as a set of beliefs or principles especially one on which:",
+      "answers": [
+        "A political system, party, or organization is based",
+        "A sports league operates",
+        "A business markets its products",
+        "A country designs its currency"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-10.md",
+        "slide": 2,
+        "name": "Ideological Foundations of Pakistan"
+      }
+    },
+    {
+      "question": "Why does GDP matter to governments and central banks, according to the slides?",
+      "answers": [
+        "It helps them plan policy, such as interest rates and budgets",
+        "It determines the exact population count of a country",
+        "It sets the international exchange rate directly",
+        "It replaces the need for a national budget"
+      ],
+      "correct": 0,
+      "source": {
+        "file": "PST_Lecture-14.md",
+        "slide": 2,
+        "name": "Pakistan's Current Economic Landscape"
       }
     }
   ]

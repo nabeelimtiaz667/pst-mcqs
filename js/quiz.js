@@ -1,5 +1,6 @@
-// Quiz controller: manages state for both Simulate and Full quiz modes,
-// including per-answer scoring, navigation rules, timer, and persistence.
+// Quiz controller: manages state for Simulate, Full (all/selected), and
+// per-Topic quiz modes, including per-answer scoring, navigation rules,
+// timer, and persistence.
 
 const POINTS_PER_QUESTION = 0.5;
 const SIMULATE_COUNT = 100;
@@ -11,7 +12,10 @@ class QuizController {
   }
 
   reset() {
-    this.mode = null; // 'simulate' | 'full'
+    this.mode = null; // 'simulate' | 'full' | 'topic'
+    this.subtype = null; // for 'full': 'full' | 'selected'
+    this.topicFile = null; // for 'topic'
+    this.topicName = null; // for 'topic'
     this.questions = [];
     this.currentIndex = 0;
     this.startTime = null;
@@ -20,23 +24,40 @@ class QuizController {
     this.timerInterval = null;
   }
 
-  async startNew(mode, allQuestions) {
+  // options: { subtype: 'full'|'selected' } for mode 'full',
+  //          { topicFile, topicName } for mode 'topic'
+  async startNew(mode, allQuestions, options = {}) {
     this.reset();
     this.mode = mode;
+
     if (mode === 'simulate') {
-      this.questions = Data.buildQuizSet(allQuestions, SIMULATE_COUNT);
+      // Simulate Quiz is always drawn from the important-slide question pool.
+      const candidates = Data.getImportantIndices(allQuestions);
+      this.questions = Data.buildQuizSet(allQuestions, candidates, SIMULATE_COUNT);
       this.startTime = Date.now();
       this.durationMs = SIMULATE_DURATION_MS;
-    } else {
-      this.questions = Data.buildQuizSet(allQuestions, allQuestions.length);
+    } else if (mode === 'full') {
+      this.subtype = options.subtype === 'selected' ? 'selected' : 'full';
+      const candidates = this.subtype === 'selected'
+        ? Data.getImportantIndices(allQuestions)
+        : allQuestions.map((_, i) => i);
+      this.questions = Data.buildQuizSet(allQuestions, candidates, candidates.length);
       this.persistFull();
+    } else if (mode === 'topic') {
+      this.topicFile = options.topicFile;
+      this.topicName = options.topicName;
+      const candidates = Data.getTopicIndices(allQuestions, options.topicFile);
+      this.questions = Data.buildQuizSet(allQuestions, candidates, candidates.length);
+      // Topic quizzes are ephemeral: never persisted to a cookie session.
     }
+
     this.currentIndex = 0;
   }
 
   resumeFull(rawState, allQuestions) {
     this.reset();
     this.mode = 'full';
+    this.subtype = rawState.subtype;
     this.questions = Data.rebuildQuizSet(allQuestions, rawState.entries);
     this.currentIndex = rawState.currentIndex;
   }
@@ -57,7 +78,7 @@ class QuizController {
   }
 
   canGoPrev() {
-    return this.mode === 'full' && this.currentIndex > 0;
+    return (this.mode === 'full' || this.mode === 'topic') && this.currentIndex > 0;
   }
 
   canGoNext() {
@@ -100,7 +121,7 @@ class QuizController {
   }
 
   persistFull() {
-    Storage.saveFullQuizState(this.questions, this.currentIndex);
+    Storage.saveFullQuizState(this.questions, this.currentIndex, this.subtype);
   }
 
   finishFull() {

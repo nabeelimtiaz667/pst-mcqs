@@ -51,7 +51,9 @@ function renderHome() {
   const resumeState = Storage.loadFullQuizStateRaw();
   const banner = document.getElementById('resume-banner');
   if (resumeState && resumeState.entries.length) {
+    const label = resumeState.subtype === 'selected' ? 'Selected Quiz' : 'Full Quiz';
     const answered = resumeState.entries.filter(e => e.userAnswer !== null).length;
+    banner.querySelector('strong').textContent = `You have a paused ${label}`;
     document.getElementById('resume-progress-text').textContent =
       `Question ${resumeState.currentIndex + 1} of ${resumeState.entries.length} · ${answered} answered`;
     banner.classList.remove('hidden');
@@ -113,15 +115,46 @@ document.getElementById('btn-simulate-quiz').addEventListener('click', async () 
   enterQuiz();
 });
 
-document.getElementById('btn-full-quiz').addEventListener('click', async () => {
+// ---------- FULL QUIZ CHOICE MODAL ----------
+
+function openFullQuizModal() {
+  const optionsEl = document.getElementById('fullquiz-options');
+  optionsEl.innerHTML = '';
+  const importantCount = Data.getImportantIndices(allQuestions).length;
+
+  const fullOpt = document.createElement('button');
+  fullOpt.className = 'choice-option';
+  fullOpt.innerHTML = `<span>Attempt Quiz (All Slides)</span><span class="choice-count">${allQuestions.length} questions</span>`;
+  fullOpt.addEventListener('click', () => selectFullQuizSubtype('full'));
+
+  const selectedOpt = document.createElement('button');
+  selectedOpt.className = 'choice-option';
+  selectedOpt.innerHTML = `<span>Attempt Quiz (Important Slides)</span><span class="choice-count">${importantCount} questions</span>`;
+  selectedOpt.addEventListener('click', () => selectFullQuizSubtype('selected'));
+
+  optionsEl.appendChild(fullOpt);
+  optionsEl.appendChild(selectedOpt);
+  document.getElementById('fullquiz-modal-overlay').classList.remove('hidden');
+}
+
+function closeFullQuizModal() {
+  document.getElementById('fullquiz-modal-overlay').classList.add('hidden');
+}
+
+async function selectFullQuizSubtype(subtype) {
+  closeFullQuizModal();
   const existing = Storage.loadFullQuizStateRaw();
   if (existing && existing.entries.length) {
-    const ok = await showModal('Starting a new Full Quiz will discard your paused quiz progress. Continue?');
+    const label = existing.subtype === 'selected' ? 'Selected Quiz' : 'Full Quiz';
+    const ok = await showModal(`Starting a new Full Quiz will discard your paused ${label} progress. Continue? (Only one Full Quiz session is kept at a time.)`);
     if (!ok) return;
   }
-  await quiz.startNew('full', allQuestions);
+  await quiz.startNew('full', allQuestions, { subtype });
   enterQuiz();
-});
+}
+
+document.getElementById('btn-full-quiz').addEventListener('click', openFullQuizModal);
+document.getElementById('btn-fullquiz-cancel').addEventListener('click', closeFullQuizModal);
 
 document.getElementById('btn-resume-full').addEventListener('click', () => {
   const state = Storage.loadFullQuizStateRaw();
@@ -129,6 +162,38 @@ document.getElementById('btn-resume-full').addEventListener('click', () => {
   quiz.resumeFull(state, allQuestions);
   enterQuiz();
 });
+
+// ---------- TOPIC QUIZ CHOICE MODAL ----------
+
+function openTopicModal() {
+  const optionsEl = document.getElementById('topic-options');
+  optionsEl.innerHTML = '';
+  const sources = Data.getUniqueSources(allQuestions);
+
+  sources.forEach(src => {
+    const count = Data.getTopicIndices(allQuestions, src.file).length;
+    const btn = document.createElement('button');
+    btn.className = 'choice-option';
+    btn.innerHTML = `<span>${src.name}</span><span class="choice-count">${count} questions</span>`;
+    btn.addEventListener('click', () => startTopicQuiz(src));
+    optionsEl.appendChild(btn);
+  });
+
+  document.getElementById('topic-modal-overlay').classList.remove('hidden');
+}
+
+function closeTopicModal() {
+  document.getElementById('topic-modal-overlay').classList.add('hidden');
+}
+
+async function startTopicQuiz(src) {
+  closeTopicModal();
+  await quiz.startNew('topic', allQuestions, { topicFile: src.file, topicName: src.name });
+  enterQuiz();
+}
+
+document.getElementById('btn-topic-quiz').addEventListener('click', openTopicModal);
+document.getElementById('btn-topic-cancel').addEventListener('click', closeTopicModal);
 
 document.getElementById('btn-read-sources').addEventListener('click', () => {
   renderSourcesList();
@@ -186,7 +251,10 @@ function updateTimerDisplay() {
 
 function renderQuestion() {
   const q = quiz.currentQuestion;
-  document.getElementById('quiz-progress').textContent = `${quiz.currentIndex + 1} out of ${quiz.total}`;
+  const progressText = quiz.mode === 'topic'
+    ? `${quiz.topicName} · ${quiz.currentIndex + 1} out of ${quiz.total}`
+    : `${quiz.currentIndex + 1} out of ${quiz.total}`;
+  document.getElementById('quiz-progress').textContent = progressText;
   document.getElementById('question-text').textContent = q.question;
 
   const answersList = document.getElementById('answers-list');
@@ -222,7 +290,7 @@ function renderQuestion() {
 
   const prevBtn = document.getElementById('btn-prev');
   const nextBtn = document.getElementById('btn-next');
-  if (quiz.mode === 'full') {
+  if (quiz.mode === 'full' || quiz.mode === 'topic') {
     prevBtn.classList.remove('hidden');
     prevBtn.disabled = !quiz.canGoPrev();
   } else {
@@ -242,9 +310,10 @@ document.getElementById('btn-next').addEventListener('click', () => {
 });
 
 document.getElementById('btn-exit-quiz').addEventListener('click', async () => {
-  if (quiz.mode === 'full') {
+  if (quiz.mode === 'full' || quiz.mode === 'topic') {
     // Full quiz progress is already persisted after every answer/navigation,
-    // so users can leave and resume later without any confirmation.
+    // so users can leave and resume later without any confirmation. Topic
+    // quizzes aren't persisted at all, so leaving is just as casual.
     renderHome();
     showView('home');
     return;
@@ -276,9 +345,13 @@ function submitQuiz(timeUp) {
   stopTimer();
   if (quiz.mode === 'simulate') {
     lastResult = quiz.finishSimulate();
-  } else {
+  } else if (quiz.mode === 'full') {
     lastResult = quiz.computeResults();
     quiz.finishFull();
+  } else {
+    // Topic quizzes are ephemeral: nothing was persisted, nothing to clear.
+    lastResult = quiz.computeResults();
+    lastResult.topicName = quiz.topicName;
   }
   lastResult.timeUp = timeUp;
   renderResult();
@@ -308,9 +381,10 @@ function renderResult() {
          <span>${r.answeredCount} of ${r.total} questions answered</span>`;
   } else {
     scoreEl.textContent = `${r.correctCount} / ${r.total} correct`;
+    const modeLabel = r.mode === 'topic' ? `${r.topicName} quiz` : 'Full Quiz mode';
     detailsEl.innerHTML = `
       <span>${r.answeredCount} of ${r.total} questions answered</span>
-      <span>Full Quiz mode is not scored with points</span>
+      <span>${modeLabel} is not scored with points</span>
     `;
   }
 }
@@ -330,16 +404,36 @@ function renderSourcesList() {
   });
 }
 
+let readerFile = null;
+let readerSlides = [];
+
 async function openSourceReader(src) {
   document.getElementById('reader-title').textContent = src.name;
   const contentEl = document.getElementById('reader-content');
   contentEl.innerHTML = '<p class="slide-line">Loading...</p>';
   showView('sourceReader');
 
-  const slides = await Sources.fetchSlides(src.file);
-  contentEl.innerHTML = '';
-  contentEl.appendChild(Sources.renderSlides(slides));
+  readerFile = src.file;
+  readerSlides = await Sources.fetchSlides(src.file);
+  renderReaderContent();
 }
+
+function renderReaderContent() {
+  const contentEl = document.getElementById('reader-content');
+  const onlyImportant = document.getElementById('filter-important-toggle').checked;
+  const slidesToShow = onlyImportant
+    ? readerSlides.filter(s => Data.isImportantSlide(readerFile, s.number))
+    : readerSlides;
+
+  contentEl.innerHTML = '';
+  if (!slidesToShow.length) {
+    contentEl.innerHTML = '<p class="slide-line">No important slides are marked for this lecture.</p>';
+    return;
+  }
+  contentEl.appendChild(Sources.renderSlides(slidesToShow, readerFile));
+}
+
+document.getElementById('filter-important-toggle').addEventListener('change', renderReaderContent);
 
 document.getElementById('btn-sources-back-home').addEventListener('click', () => {
   renderHome();

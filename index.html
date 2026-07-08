@@ -28,11 +28,15 @@
     <div class="option-grid">
       <button class="option-card" id="btn-simulate-quiz">
         <span class="option-title">Simulate Quiz</span>
-        <span class="option-desc">100 random questions &middot; 45 min timer &middot; scored, no going back</span>
+        <span class="option-desc">100 questions from key slides &middot; 45 min timer &middot; scored, no going back</span>
       </button>
       <button class="option-card" id="btn-full-quiz">
         <span class="option-title">Full Quiz</span>
-        <span class="option-desc">All 150 questions &middot; no timer &middot; browse back and forth</span>
+        <span class="option-desc">Attempt all questions or just the key slides &middot; no timer &middot; browse back and forth</span>
+      </button>
+      <button class="option-card" id="btn-topic-quiz">
+        <span class="option-title">Quiz by Topic</span>
+        <span class="option-desc">Pick one lecture topic &middot; no timer &middot; not saved between sessions</span>
       </button>
       <button class="option-card" id="btn-read-sources">
         <span class="option-title">Read Sources</span>
@@ -92,6 +96,15 @@
       <button id="btn-reader-back" class="btn btn-ghost btn-small back-btn">&larr; Sources</button>
       <h1 id="reader-title"></h1>
     </header>
+    <div class="reader-filter">
+      <label class="switch-label" for="filter-important-toggle">
+        <span class="switch-text">Show only important slides</span>
+        <span class="switch">
+          <input type="checkbox" id="filter-important-toggle">
+          <span class="switch-track"><span class="switch-thumb"></span></span>
+        </span>
+      </label>
+    </div>
     <div id="reader-content" class="reader-content"></div>
   </section>
 
@@ -116,6 +129,30 @@
     <div class="modal-actions modal-actions-split">
       <button id="btn-clear-history" class="btn btn-ghost btn-small">Clear History</button>
       <button id="btn-close-history" class="btn btn-accent">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Full Quiz choice modal -->
+<div id="fullquiz-modal-overlay" class="modal-overlay hidden">
+  <div class="modal modal-history">
+    <h2 class="modal-history-title">Full Quiz</h2>
+    <p class="modal-choice-desc">Choose which question set to attempt. Only one Full Quiz session is saved for resuming later, regardless of which option you pick.</p>
+    <div id="fullquiz-options" class="choice-list"></div>
+    <div class="modal-actions">
+      <button id="btn-fullquiz-cancel" class="btn btn-ghost">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- Topic quiz choice modal -->
+<div id="topic-modal-overlay" class="modal-overlay hidden">
+  <div class="modal modal-history">
+    <h2 class="modal-history-title">Quiz by Topic</h2>
+    <p class="modal-choice-desc">Pick a lecture topic to attempt. Not timed, and progress isn't saved between sessions.</p>
+    <div id="topic-options" class="choice-list history-list-scroll"></div>
+    <div class="modal-actions">
+      <button id="btn-topic-cancel" class="btn btn-ghost">Cancel</button>
     </div>
   </div>
 </div>

@@ -29,17 +29,32 @@ const Sources = {
     return slides;
   },
 
-  renderSlides(slides) {
+  // `file` is used to look up which slides are flagged as important
+  // (the primary source of quiz questions) so they can be badged.
+  renderSlides(slides, file) {
     const container = document.createElement('div');
 
     slides.forEach(slide => {
       const card = document.createElement('div');
-      card.className = 'slide-card';
+      const isImportant = Data.isImportantSlide(file, slide.number);
+      card.className = 'slide-card' + (isImportant ? ' slide-important' : '');
+
+      const badgeRow = document.createElement('div');
+      badgeRow.className = 'slide-badge-row';
 
       const badge = document.createElement('span');
       badge.className = 'slide-badge';
       badge.textContent = `Slide ${slide.number}`;
-      card.appendChild(badge);
+      badgeRow.appendChild(badge);
+
+      if (isImportant) {
+        const importantBadge = document.createElement('span');
+        importantBadge.className = 'slide-important-badge';
+        importantBadge.textContent = '★ Important';
+        badgeRow.appendChild(importantBadge);
+      }
+
+      card.appendChild(badgeRow);
 
       let bulletList = null;
       slide.lines.forEach(line => {
